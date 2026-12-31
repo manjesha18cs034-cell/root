@@ -1,0 +1,5 @@
+- [x] Remove owner/admin and stock-management screens and unused app functions while preserving public catalog availability.
+- [x] Keep the Google Maps embed on Contact and add a direct Google Maps link.
+- [x] Verify public catalog availability, removed admin addresses, route generation, and build status; live Maps rendering was not tested in the sandbox.
+- [ ] Update the map to a credentialed Maps JavaScript view only if Google Maps setup is accepted; the connection card was declined.
+- [ ] Replace the current listed map location if the user provides a verified shop address or Maps link.
