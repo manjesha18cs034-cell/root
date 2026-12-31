@@ -1,0 +1,18 @@
+﻿{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "manjesha18cs034-cell-root",
+  "main": ".output/server/index.mjs",
+  "compatibility_date": "2026-12-31",
+  "compatibility_flags": ["nodejs_compat"],
+  "no_bundle": true,
+  "assets": {
+    "directory": ".output/public",
+    "binding": "ASSETS"
+  },
+  "rules": [
+    {
+      "type": "ESModule",
+      "globs": ["**/*.mjs", "**/*.js"]
+    }
+  ]
+}
